@@ -1,4 +1,4 @@
-# Screen Recoding Linke
+# Screen Recoding Link
 Task 1: https://drive.google.com/file/d/1TQBYTFycD-KUCfPa1FMDenc5awwS2xsB/view?usp=drive_link
 Task 2: https://drive.google.com/file/d/1wnqZgktkEs2yWg0gR7zJQbPlxxRZgrF_/view?usp=drive_link
 
