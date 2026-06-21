@@ -1,3 +1,8 @@
+# Screen Recoding Linke
+Task 1: https://drive.google.com/file/d/1TQBYTFycD-KUCfPa1FMDenc5awwS2xsB/view?usp=drive_link
+Task 2: https://drive.google.com/file/d/1wnqZgktkEs2yWg0gR7zJQbPlxxRZgrF_/view?usp=drive_link
+
+
 # TaskBoard — Project Management App
 
 A Next.js 15 fullstack application for managing projects, tasks, and team members. TypeScript + Prisma + PostgreSQL on the server, React 19 + TanStack Query on the client.
@@ -96,3 +101,5 @@ curl -H "Authorization: Bearer <token>" http://localhost:3000/api/projects
 - Tailwind CSS 3
 - bcryptjs + jsonwebtoken
 - Vitest 2 (testing)
+
+
